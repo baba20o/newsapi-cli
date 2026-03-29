@@ -1,0 +1,12 @@
+pyproject.toml
+newsapi/__init__.py
+newsapi/__main__.py
+newsapi/api.py
+newsapi/cli.py
+newsapi_cli.egg-info/PKG-INFO
+newsapi_cli.egg-info/SOURCES.txt
+newsapi_cli.egg-info/dependency_links.txt
+newsapi_cli.egg-info/entry_points.txt
+newsapi_cli.egg-info/requires.txt
+newsapi_cli.egg-info/top_level.txt
+tests/test_api.py

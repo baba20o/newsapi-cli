@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: newsapi-cli
+Version: 0.1.0
+Summary: CLI for NewsAPI.org — search news articles, top headlines, and sources
+Requires-Python: >=3.10
+Requires-Dist: requests>=2.31
+Requires-Dist: click>=8.1
+Requires-Dist: rich>=13.0
+Requires-Dist: research-cli-base>=0.1.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
